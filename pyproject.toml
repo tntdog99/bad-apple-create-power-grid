@@ -1,0 +1,20 @@
+[project]
+name = "create-power-grid"
+version = "0.1.0"
+description = "add massive punch card towers with datapacks"
+readme = "README.md"
+authors = [
+    { name = "tntdog99", email = "epicghast12@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "beet>=0.122.0",
+    "bolt>=0.53.0",
+]
+
+[project.scripts]
+create-power-grid = "create_power_grid:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"

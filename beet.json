@@ -1,0 +1,12 @@
+{
+    "name": "punch cards",
+    "description": "import mass amount of punch cards into minecraft",
+
+    "data_pack": {
+        "load": ["src"],
+        "pack_format": 48
+    },
+    "require": ["bolt"],
+    "pipeline": ["mecha"],
+    "output": "build"
+}
